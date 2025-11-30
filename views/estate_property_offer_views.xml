@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_estate_property_offer_list" model="ir.ui.view">
+        <field name="name">estate.property.offer.list</field>
+        <field name="model">estate.property.offer</field>
+        <field name="arch" type="xml">
+            <list  string="Offers" editable="bottom">
+                <field name="price"/>
+                <field name="partner_id"/>
+                <field name="validity"/>
+                <field name="deadline_date"/>
+                <button name="action_accept" type="object" icon="fa-check" title="Accept Offer"/>
+                <button name="action_refuse" type="object" icon="fa-remove" title="Refuse Offer"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+</odoo>
